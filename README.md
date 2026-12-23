@@ -102,6 +102,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2301-match-substring-after-replacement) |
 | [2315-count-asterisks](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2325-decode-the-message) |
@@ -370,6 +371,7 @@
 | [2103-rings-and-rods](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2103-rings-and-rods) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2206-divide-array-into-equal-pairs) |
+| [2262-total-appeal-of-a-string](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2301-match-substring-after-replacement) |
 | [2325-decode-the-message](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2325-decode-the-message) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2367-number-of-arithmetic-triplets) |
@@ -685,6 +687,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Shambho2002/LeetCodeProblems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Shambho2002/LeetCodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Shambho2002/LeetCodeProblems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Shambho2002/LeetCodeProblems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
