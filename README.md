@@ -417,6 +417,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -926,6 +927,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Shambho2002/LeetCodeProblems/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
