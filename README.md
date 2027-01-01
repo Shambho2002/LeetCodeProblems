@@ -545,6 +545,7 @@
 | [0069-sqrtx](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/Shambho2002/LeetCodeProblems/tree/master/1201-ugly-number-iii) |
@@ -1137,4 +1138,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Shambho2002/LeetCodeProblems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shambho2002/LeetCodeProblems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
